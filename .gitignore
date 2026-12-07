@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets, trained models, and generated outputs
+data/
+models/
+outputs/
+*.pth
+*.joblib
+*.npz
+*.mp4
+
+# Credentials & secrets
+kaggle.json
+.env
+
+# OS / Editor
+.DS_Store
+Thumbs.db
