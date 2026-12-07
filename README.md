@@ -76,17 +76,14 @@ Designed for real-world public health compliance monitoring scenarios, MaskGuard
 ```text
 Face-Mask-Detection-System-main/
 │
-├── app.py                                              # Local Gradio web application
-├── train.py                                            # Local dataset setup and model training script
-├── maskguard_core.py                                   # Shared CV, feature extraction, and model utilities
-├── requirements.txt                                    # Python dependencies for local .venv setup
-├── MaskGuard_AI_CV_FINAL.ipynb                         # End-to-end Jupyter / Colab notebook
-├── CV_LAB_PROJECT_MID.ipynb                            # Initial baseline notebook
-├── MaskGuard_AI_Final_Feasibility_Study_Final_CV.pdf   # Final feasibility study report
-├── MaskGuard_AI_Feasibility_Study_MID.pdf              # Mid-stage feasibility study report
-├── MaskGuard AI Face Mask Detection System Final.pptx  # Project presentation slides
-├── README.md                                           # Project documentation
-└── LICENSE                                             # License file
+├── app.py                         # Local Gradio web application
+├── train.py                       # Local dataset setup and model training script
+├── maskguard_core.py              # Shared CV, feature extraction, and model utilities
+├── requirements.txt               # Python dependencies for local .venv setup
+├── MaskGuard_AI_CV_FINAL.ipynb    # End-to-end Jupyter / Colab notebook
+├── CV_LAB_PROJECT_MID.ipynb       # Initial baseline notebook
+├── README.md                      # Project documentation
+└── LICENSE                        # License file
 ```
 
 ---
