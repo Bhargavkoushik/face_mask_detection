@@ -81,7 +81,6 @@ Face-Mask-Detection-System-main/
 ├── maskguard_core.py              # Shared CV, feature extraction, and model utilities
 ├── requirements.txt               # Python dependencies for local .venv setup
 ├── MaskGuard_AI_CV_FINAL.ipynb    # End-to-end Jupyter / Colab notebook
-├── CV_LAB_PROJECT_MID.ipynb       # Initial baseline notebook
 ├── README.md                      # Project documentation
 └── LICENSE                        # License file
 ```
@@ -247,6 +246,6 @@ This project is open-source and available under the **MIT License** — see the 
 
 <div align="center">
 
-**MaskGuard AI — Personal Computer Vision Project**
+**MaskGuard AI — Computer Vision Project by BhargavKoushik**
 
 </div>
